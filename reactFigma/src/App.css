@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #23252C;
+  min-height: 100vh;
+}
+
+.profile-card {
+  width: 320px;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid black;
+  background-color: #F5F5F5;
+}
+
+.profile-content {
+  text-align: center;
+  padding: 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 14px 0 22px;
+}
+
+.btn {
+  border: 2px solid gray;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #0a66c2;
+  color: #fff;
+  border-color: #0a66c2;
+}
+
+.name {
+  margin: 0 0 6px;
+  font-size: 26px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.role {
+  margin: 0 0 8px;
+  color: orange;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.site {
+  display: inline-block;
+  margin-bottom: 16px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.section {
+  text-align: left;
+}
+
+.section+.section {
+  margin-top: 18px;
+}
+
+.section h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.section p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.profile-footer {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 14px 16px;
+  background: #efeff0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.social {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #cfcfd2;
+  display: inline-block;
+  opacity: .9;
+}
